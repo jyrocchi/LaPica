@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64">
+  <rect width="64" height="64" rx="18" fill="#ff5722"/>
+  <path d="M32 10c-11 0-19 8-19 18 0 12 19 26 19 26s19-14 19-26c0-10-8-18-19-18Z" fill="#fff8f0"/>
+  <path d="M24 29a8 8 0 0 1 16 0Zm1 5h14l-2 4H27Z" fill="#ff5722"/>
+  <text x="76" y="46" fill="#242424" font-family="Arial,sans-serif" font-size="39" font-weight="bold" letter-spacing="-2">La<tspan fill="#d63b13">Picá</tspan></text>
+</svg>
