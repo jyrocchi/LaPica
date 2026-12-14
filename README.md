@@ -1,5 +1,22 @@
 # LaPicá · El hambre tiene mapa
 
+> **⚠️ Prototipo web** — Datos ficticios (concentrados en el Maule). No hay cobros, estadísticas ni QR habilitados.
+
+🔗 **Acceso LIVE:** https://lapica-app.riceware-ai.workers.dev
+
+## Capturas del diseño
+
+| Vista | Descripción |
+|-------|-------------|
+| **Portada** | Búsqueda principal, categorías y CTA a Aportar/Planes |
+| **Mapa interactivo** | MapLibre GL + OpenFreeMap (Positron/Dark), agrupación, filtros combinables, geolocalización opcional |
+| **Aportar** | Formulario público con RUT, nombre, empresa y motivo; validación de RUT chileno |
+| **Planes** | Gratis ($0) vs Negocio ($2.999 CLP/mes) con beneficios diferenciados |
+| **Perfil móvil** | Avatar con inicial, tarjeta con rol y opciones según permisos |
+| **Administración** | Moderación de sugerencias, revisión de solicitudes, gestión de locales y categorías |
+
+> Las capturas se pueden generar con `npm run build && npm run preview` o visitando la URL LIVE.
+
 PWA gastronómica en español de Chile. Explora en el mapa o por listado, guarda locales y aporta datos del barrio. El piloto trae 60 locales ficticios repartidos entre Molina, Curicó y Talca, con un catálogo de 16 regiones y 346 comunas.
 
 ## Iniciar en DEMO
